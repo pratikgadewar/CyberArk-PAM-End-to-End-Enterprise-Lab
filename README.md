@@ -1,3 +1,4 @@
+
 # 🔐 End-to-End CyberArk PAM Enterprise Lab
 
 ### Enterprise Implementation | Identity Security | Automation | Operations
@@ -25,8 +26,9 @@ An independent enterprise CyberArk Privileged Access Management
 privileged account lifecycle management, credential security,
 session management, automation, disaster recovery and governance.
 
-The project demonstrates technical design, operational knowledge
-and structured approaches to enterprise PAM implementation.
+The project demonstrates technical design, operational knowledge,
+PowerShell automation, automated testing and structured approaches
+to enterprise PAM implementation.
 
 ### Project Objectives
 
@@ -36,6 +38,7 @@ and structured approaches to enterprise PAM implementation.
 - Explore PSM session management and monitoring.
 - Understand application credential integration.
 - Demonstrate PowerShell-based onboarding validation.
+- Implement automated validation using GitHub Actions.
 - Document HA/DR and upgrade readiness.
 - Establish operational and audit procedures.
 
@@ -64,18 +67,19 @@ and structured approaches to enterprise PAM implementation.
 
 ## 🧭 Lab Navigation & Validation Status
 
-| Lab | Technical Module | Documentation | Live Validation |
+| Lab | Technical Module | Documentation | Validation Status |
 |---|---|---|---|
-| 01 | Implementation Readiness | [View Lab](labs/01-Implementation-Readiness.md) | Pending |
-| 02 | Safes and Account Lifecycle | [View Lab](labs/02-Safes-and-Account-Lifecycle.md) | Pending |
-| 03 | CPM Password Management | [View Lab](labs/03-CPM-Password-Management.md) | Pending |
-| 04 | PSM Session Management | [View Lab](labs/04-PSM-Session-Management.md) | Pending |
-| 05 | CP and CCP Integration | [View Lab](labs/05-CP-CCP-Integration.md) | Pending |
-| 06 | PowerShell Automation | [View Lab](labs/06-PowerShell-Automation.md) | Offline validated; live pending |
-| 07 | HA, DR and Upgrade Planning | [View Lab](labs/07-HA-DR-and-Upgrade-Planning.md) | Pending |
-| 08 | Operations and Governance | [View Lab](labs/08-Operations-and-Governance.md) | Pending |
+| 01 | Implementation Readiness | [View Lab](labs/01-Implementation-Readiness.md) | Live pending |
+| 02 | Safes and Account Lifecycle | [View Lab](labs/02-Safes-and-Account-Lifecycle.md) | Live pending |
+| 03 | CPM Password Management | [View Lab](labs/03-CPM-Password-Management.md) | Live pending |
+| 04 | PSM Session Management | [View Lab](labs/04-PSM-Session-Management.md) | Live pending |
+| 05 | CP and CCP Integration | [View Lab](labs/05-CP-CCP-Integration.md) | Live pending |
+| 06 | PowerShell Automation | [View Lab](labs/06-PowerShell-Automation.md) | ✅ Offline and CI validated |
+| 07 | HA, DR and Upgrade Planning | [View Lab](labs/07-HA-DR-and-Upgrade-Planning.md) | Live pending |
+| 08 | Operations and Governance | [View Lab](labs/08-Operations-and-Governance.md) | Live pending |
 
 All eight technical modules have documented reference exercises.
+Lab 06 has successfully completed offline execution and automated CI validation.
 
 ---
 
@@ -89,8 +93,7 @@ All eight technical modules have documented reference exercises.
 - Security and implementation considerations.
 - Pre-deployment validation.
 
-**Business Value:** Reduce implementation risks and improve
-deployment readiness.
+**Business Value:** Reduce implementation risks and improve deployment readiness.
 
 📂 [View Lab 01](labs/01-Implementation-Readiness.md)
 
@@ -106,8 +109,7 @@ deployment readiness.
 - Role-based access control.
 - Account lifecycle governance.
 
-**Business Value:** Improve privileged account visibility
-and enforce least-privilege access.
+**Business Value:** Improve privileged account visibility and enforce least-privilege access.
 
 📂 [View Lab 02](labs/02-Safes-and-Account-Lifecycle.md)
 
@@ -123,8 +125,7 @@ and enforce least-privilege access.
 - Platform configuration.
 - Credential management troubleshooting.
 
-**Business Value:** Reduce credential-related security risks
-and support controlled password management.
+**Business Value:** Reduce credential-related security risks and support controlled password management.
 
 📂 [View Lab 03](labs/03-CPM-Password-Management.md)
 
@@ -140,8 +141,7 @@ and support controlled password management.
 - Session troubleshooting.
 - Session audit considerations.
 
-**Business Value:** Improve accountability, monitoring and
-control of privileged activities.
+**Business Value:** Improve accountability, monitoring and control of privileged activities.
 
 📂 [View Lab 04](labs/04-PSM-Session-Management.md)
 
@@ -157,8 +157,7 @@ control of privileged activities.
 - Integration dependencies.
 - Application credential troubleshooting.
 
-**Business Value:** Reduce reliance on hardcoded application
-credentials.
+**Business Value:** Reduce reliance on hardcoded application credentials.
 
 📂 [View Lab 05](labs/05-CP-CCP-Integration.md)
 
@@ -170,14 +169,34 @@ credentials.
 
 - Account inventory validation.
 - Onboarding readiness checks.
-- Data quality and input validation.
-- Automated reporting.
-- Operational efficiency.
+- Duplicate account detection.
+- Missing owner identification.
+- Demo platform validation.
+- Data quality and automated reporting.
+- Expected versus actual results comparison.
+- Continuous integration using GitHub Actions.
 
-**Business Value:** Reduce repetitive manual validation and
-improve onboarding consistency.
+### Execution Results
+
+| Test Metric | Actual Result |
+|---|---|
+| Total Fictional Accounts | 6 |
+| Ready for Onboarding | 2 |
+| Requires Review | 4 |
+| Duplicate Account-Target Records | 2 |
+| Missing Owner | 1 |
+| Unsupported Demo Platform | 1 |
+| Local PowerShell Execution | ✅ PASS |
+| Expected vs Actual Results | ✅ PASS |
+| GitHub Actions Validation | ✅ PASS |
+
+**Business Value:** Reduce repetitive manual validation and improve onboarding consistency before privileged accounts are submitted for approval.
 
 📂 [View Lab 06](labs/06-PowerShell-Automation.md)
+
+📊 [View Execution Evidence](evidence/PowerShell-Execution-Results.md)
+
+📄 [View Generated Validation Report](sample-data/readiness-report.csv)
 
 ---
 
@@ -191,8 +210,7 @@ improve onboarding consistency.
 - Upgrade compatibility checks.
 - Post-upgrade validation.
 
-**Business Value:** Support platform resilience, service
-continuity and controlled infrastructure changes.
+**Business Value:** Support platform resilience, service continuity and controlled infrastructure changes.
 
 📂 [View Lab 07](labs/07-HA-DR-and-Upgrade-Planning.md)
 
@@ -208,8 +226,7 @@ continuity and controlled infrastructure changes.
 - Audit documentation.
 - Change management.
 
-**Business Value:** Improve operational reliability,
-accountability and audit readiness.
+**Business Value:** Improve operational reliability, accountability and audit readiness.
 
 📂 [View Lab 08](labs/08-Operations-and-Governance.md)
 
@@ -217,8 +234,25 @@ accountability and audit readiness.
 
 ## ⚡ PowerShell Automation
 
-This repository includes an offline PowerShell example for
-validating privileged account onboarding readiness.
+This repository includes an offline PowerShell example for validating privileged account onboarding readiness.
+
+### Automation Workflow
+
+```mermaid
+flowchart TD
+    A[Sample Account Inventory] --> B[PowerShell Validation]
+    B --> C{Metadata Checks}
+    C -->|Valid| D[Ready for Review and Approval]
+    C -->|Invalid| E[Requires Review]
+    D --> F[Generate CSV Report]
+    E --> F
+    F --> G[Compare Expected Results]
+    G --> H{Results Match?}
+    H -->|Yes| I[Validation Pass]
+    H -->|No| J[Validation Fail]
+```
+
+### Automation Resources
 
 | Resource | Link |
 |---|---|
@@ -226,9 +260,61 @@ validating privileged account onboarding readiness.
 | Automation Documentation | [View Guide](automation/README.md) |
 | Sample Account Inventory | [View Inventory](sample-data/onboarding-inventory.csv) |
 | Expected Validation Report | [View Expected Report](sample-data/expected-readiness-report.csv) |
+| Actual Validation Report | [View Actual Report](sample-data/readiness-report.csv) |
+| Local Execution Evidence | [View Evidence](evidence/PowerShell-Execution-Results.md) |
 
-The inventory and expected report use fictional lab data.
-Offline PowerShell runtime validation completed successfully. [View Execution Evidence](evidence/PowerShell-Execution-Results.md).
+### Execute Locally
+
+```bash
+pwsh -NoProfile -File ./automation/Test-OnboardingReadiness.ps1
+```
+
+The inventory and reports use fictional lab data.
+
+Offline validation was successfully executed on macOS using PowerShell 7.7.1.
+
+---
+
+## 🚀 Continuous Integration & Automated Testing
+
+[![CyberArk PAM Validation](https://github.com/pratikgadewar/CyberArk-PAM-End-to-End-Enterprise-Lab/actions/workflows/powershell-validation.yml/badge.svg?branch=main)](https://github.com/pratikgadewar/CyberArk-PAM-End-to-End-Enterprise-Lab/actions/workflows/powershell-validation.yml)
+
+GitHub Actions automatically executes the PowerShell onboarding validation script and compares its generated report with expected results.
+
+### CI Workflow
+
+```mermaid
+flowchart LR
+    A[Git Push or Pull Request] --> B[GitHub Actions]
+    B --> C[Checkout Repository]
+    C --> D[Execute PowerShell]
+    D --> E[Validate CSV Results]
+    E --> F[Publish Workflow Status]
+```
+
+### Workflow Configuration
+
+| Configuration | Details |
+|---|---|
+| CI Platform | GitHub Actions |
+| Runner | Ubuntu 24.04 |
+| Scripting | PowerShell |
+| Result Comparison | Python |
+| Trigger | Push, Pull Request and Manual Execution |
+| Repository Permissions | Read-only contents |
+| Initial Workflow Result | ✅ Passed |
+
+### Key Benefits
+
+- Automated regression validation.
+- Consistent onboarding metadata checks.
+- Repeatable testing across environments.
+- Early detection of unexpected script behavior.
+- Transparent and publicly accessible CI status.
+
+🔗 [View Workflow Configuration](.github/workflows/powershell-validation.yml)
+
+🔗 [View GitHub Actions Execution History](https://github.com/pratikgadewar/CyberArk-PAM-End-to-End-Enterprise-Lab/actions)
 
 ---
 
@@ -249,7 +335,9 @@ Offline PowerShell runtime validation completed successfully. [View Execution Ev
 |---|---|
 | PAM | CyberArk Vault, PVWA, CPM, PSM |
 | Application Security | Credential Provider, Central Credential Provider |
-| Automation | PowerShell, REST API concepts |
+| Automation | PowerShell, Python, REST API concepts |
+| Continuous Integration | GitHub Actions, Automated Validation |
+| Version Control | Git, GitHub |
 | Identity | Active Directory, RBAC |
 | Resilience | HA/DR, Replication, Failover |
 | Operations | Incident Management, RCA, ITSM |
@@ -259,15 +347,20 @@ Offline PowerShell runtime validation completed successfully. [View Execution Ev
 
 ## 📊 Project Metrics
 
+> Scope: Independent reference portfolio with six fictional account records. These results demonstrate offline automation, not production-scale CyberArk deployment.
+
 | Metric | Count / Status |
 |---|---|
 | Documented Technical Modules | 8 |
-| Reference Architecture | Available |
-| Onboarding Validation Script | Available |
+| Reference Architecture | ✅ Available |
+| Onboarding Validation Script | ✅ Available |
 | Operational Templates | 4 |
-| Sample Inventory and Expected Report | Available |
+| Fictional Accounts Validated | 6 |
+| Accounts Ready | 2 |
+| Accounts Requiring Review | 4 |
+| Local PowerShell Validation | ✅ PASS |
+| Automated CI Validation | ✅ PASS |
 | Live CyberArk Lab Execution | Pending |
-| PowerShell Runtime Evidence | [PASS - View Evidence](evidence/PowerShell-Execution-Results.md) |
 
 ---
 
@@ -281,6 +374,7 @@ Offline PowerShell runtime validation completed successfully. [View Execution Ev
 | PSM | Secure session monitoring |
 | CP / CCP | Application credential security |
 | Automation | Efficient account onboarding validation |
+| Continuous Integration | Automated script quality checks |
 | HA/DR | Business continuity and recovery planning |
 | Governance | Access reviews and audit readiness |
 
@@ -288,15 +382,28 @@ Offline PowerShell runtime validation completed successfully. [View Execution Ev
 
 ## 📸 Lab Execution & Evidence
 
-The following evidence will be added as individual
-reference exercises are executed and validated:
+### Completed Evidence
 
-- Authorized lab configuration screenshots.
-- PowerShell execution outputs.
-- Expected versus actual validation results.
+- ✅ Local PowerShell execution.
+- ✅ Generated CSV validation report.
+- ✅ Expected versus actual validation results.
+- ✅ GitHub Actions workflow execution.
+- ✅ Live CI status badge.
+
+| Evidence | Status |
+|---|---|
+| [PowerShell Execution Results](evidence/PowerShell-Execution-Results.md) | ✅ Available |
+| [Actual Readiness Report](sample-data/readiness-report.csv) | ✅ Available |
+| [Expected Readiness Report](sample-data/expected-readiness-report.csv) | ✅ Available |
+| [GitHub Actions Workflow](https://github.com/pratikgadewar/CyberArk-PAM-End-to-End-Enterprise-Lab/actions) | ✅ Available |
+
+### Planned Evidence
+
+- Authorized CyberArk lab configuration screenshots.
+- Live integration test results.
 - Sanitized diagnostic logs.
 - Technical demonstration GIFs.
-- Lab completion reports.
+- Additional lab completion reports.
 
 ---
 
@@ -306,15 +413,13 @@ reference exercises are executed and validated:
 
 [View Repository](https://github.com/pratikgadewar/CyberArk-PAM-Troubleshooting-RCA-Handbook)
 
-Component-specific troubleshooting runbooks, fictional
-incident scenarios and operational documentation.
+Component-specific troubleshooting runbooks, fictional incident scenarios and operational documentation.
 
 ### CyberArk REST API & PowerShell Automation
 
 [View Repository](https://github.com/pratikgadewar/CyberArk-PAM-REST-API-PowerShell-Automation)
 
-Offline mock API workflows, account onboarding validation,
-metadata management and integration testing.
+Offline mock API workflows, account onboarding validation, metadata management and integration testing.
 
 ---
 
@@ -325,8 +430,10 @@ metadata management and integration testing.
 - [x] Offline onboarding validation script.
 - [x] Operational and governance templates.
 - [x] PowerShell runtime validation (offline).
-- [ ] Actual lab screenshots and test evidence.
-- [ ] GitHub Actions automated testing.
+- [x] Expected versus actual results validation.
+- [x] GitHub Actions automated testing.
+- [x] Live CI workflow status badge.
+- [ ] Authorized live CyberArk lab screenshots and evidence.
 - [ ] Technical demonstration GIFs.
 - [ ] CyberArk Privilege Cloud reference project.
 
@@ -334,17 +441,13 @@ metadata management and integration testing.
 
 ## 🔒 Security & Project Scope
 
-This is an independent educational and professional
-reference portfolio using conceptual architecture,
-planned lab exercises and fictional sample data.
+This is an independent educational and professional reference portfolio using conceptual architecture, documented reference exercises and fictional sample data.
 
-It does not contain confidential employer information,
-production credentials or customer infrastructure details.
+It does not contain confidential employer information, production credentials or customer infrastructure details.
 
-Live CyberArk deployment and evidence validation are pending.
-All operational activities must follow authorized,
-version-specific vendor documentation and approved
-organizational security procedures.
+Offline automation and CI validation have been completed successfully. Live CyberArk deployment and integration testing remain pending.
+
+All operational activities must follow authorized, version-specific vendor documentation and approved organizational security procedures.
 
 ---
 
