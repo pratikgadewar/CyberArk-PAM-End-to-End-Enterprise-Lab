@@ -70,7 +70,7 @@ and structured approaches to enterprise PAM implementation.
 | 03 | CPM Password Management | [View Lab](labs/03-CPM-Password-Management.md) | Pending |
 | 04 | PSM Session Management | [View Lab](labs/04-PSM-Session-Management.md) | Pending |
 | 05 | CP and CCP Integration | [View Lab](labs/05-CP-CCP-Integration.md) | Pending |
-| 06 | PowerShell Automation | [View Lab](labs/06-PowerShell-Automation.md) | Pending |
+| 06 | PowerShell Automation | [View Lab](labs/06-PowerShell-Automation.md) | Offline validated; live pending |
 | 07 | HA, DR and Upgrade Planning | [View Lab](labs/07-HA-DR-and-Upgrade-Planning.md) | Pending |
 | 08 | Operations and Governance | [View Lab](labs/08-Operations-and-Governance.md) | Pending |
 
@@ -227,7 +227,7 @@ validating privileged account onboarding readiness.
 | Expected Validation Report | [View Expected Report](sample-data/expected-readiness-report.csv) |
 
 The inventory and expected report use fictional lab data.
-Runtime validation and observed execution evidence are pending.
+Offline PowerShell runtime validation completed successfully. [View Execution Evidence](evidence/PowerShell-Execution-Results.md).
 
 ---
 
@@ -266,7 +266,7 @@ Runtime validation and observed execution evidence are pending.
 | Operational Templates | 4 |
 | Sample Inventory and Expected Report | Available |
 | Live CyberArk Lab Execution | Pending |
-| PowerShell Runtime Evidence | Pending |
+| PowerShell Runtime Evidence | [PASS - View Evidence](evidence/PowerShell-Execution-Results.md) |
 
 ---
 
@@ -323,7 +323,7 @@ metadata management and integration testing.
 - [x] Eight documented technical modules.
 - [x] Offline onboarding validation script.
 - [x] Operational and governance templates.
-- [ ] PowerShell runtime validation.
+- [x] PowerShell runtime validation (offline).
 - [ ] Actual lab screenshots and test evidence.
 - [ ] GitHub Actions automated testing.
 - [ ] Technical demonstration GIFs.
