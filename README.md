@@ -8,6 +8,7 @@
 ![Labs](https://img.shields.io/badge/Technical%20Modules-8-purple)
 ![Security](https://img.shields.io/badge/Security-Privileged%20Access-green)
 ![Status](https://img.shields.io/badge/Project-Reference%20Lab-orange)
+[![CyberArk PAM Validation](https://github.com/pratikgadewar/CyberArk-PAM-End-to-End-Enterprise-Lab/actions/workflows/powershell-validation.yml/badge.svg?branch=main)](https://github.com/pratikgadewar/CyberArk-PAM-End-to-End-Enterprise-Lab/actions/workflows/powershell-validation.yml)
 
 **Author:** Pratik Gadewar  
 **Role:** CyberArk PAM Consultant / IAM Engineer  
