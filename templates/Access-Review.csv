@@ -1,0 +1,3 @@
+ReviewId,SafeLabel,RoleLabel,OwnerLabel,IntendedPurpose,ReviewDecision,FollowUp,Status
+DEMO-AR-001,LAB-WINDOWS-OPS,Test-Operator,Lab-Ops,Approved laboratory maintenance,Retain,Confirm expiry date,Example
+DEMO-AR-002,LAB-LINUX-OPS,Test-Former-Operator,Lab-Ops,No ongoing need,Remove,Verify revocation in lab,Example

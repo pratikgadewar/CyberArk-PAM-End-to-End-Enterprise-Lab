@@ -1,0 +1,7 @@
+RequestId,AccountName,Target,Safe,Platform,Owner
+REQ-001,lab-admin-01,win01.example.invalid,LAB-WIN,Windows,LabOps
+REQ-002,lab-svc-02,linux01.example.invalid,LAB-LINUX,Linux,AppTeam
+REQ-003,lab-db-01,db01.example.invalid,LAB-DB,Database,
+REQ-004,lab-admin-01,win01.example.invalid,LAB-WIN,Windows,LabOps
+REQ-005,lab-svc-05,app01.example.invalid,LAB-APP,Other,AppTeam
+REQ-006,lab-svc-06,linux02.example.invalid,LAB-LINUX,Linux,LabOps
