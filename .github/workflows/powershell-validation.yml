@@ -1,0 +1,54 @@
+name: CyberArk PAM PowerShell Validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  onboarding-validation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Check PowerShell version
+        run: pwsh --version
+
+      - name: Execute onboarding validation
+        run: |
+          rm -f sample-data/readiness-report.csv
+          pwsh -NoProfile -File ./automation/Test-OnboardingReadiness.ps1
+
+      - name: Verify expected results
+        run: |
+          python3 - <<'PY'
+          import csv
+
+          def read_report(path):
+              with open(path, encoding="utf-8-sig", newline="") as f:
+                  return list(csv.DictReader(f))
+
+          actual = read_report("sample-data/readiness-report.csv")
+          expected = read_report("sample-data/expected-readiness-report.csv")
+
+          if not expected or actual != expected:
+              raise SystemExit("FAIL: Actual results do not match expected results.")
+
+          ready = sum(row["Status"] == "Ready" for row in actual)
+          review = sum(row["Status"] == "Review" for row in actual)
+
+          print(f"Total accounts: {len(actual)}")
+          print(f"Ready: {ready}")
+          print(f"Requires review: {review}")
+          print("PASS: All validation results match.")
+          PY
